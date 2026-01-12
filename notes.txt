@@ -1,0 +1,43 @@
+1. Introduction to Computer Networks
+A computer network is a set of computers connected together for the purpose of sharing resources. The most common resource shared today is a connection to the Internet. Other resources can include a printer or a file server.
+
+2. Types of Networks
+- LAN (Local Area Network): Covers a small area like a room, building, or campus.
+- MAN (Metropolitan Area Network): Covers a city or town.
+- WAN (Wide Area Network): Covers a large geographical area, often a country or continent.
+
+3. Network Topologies
+- Star Topology: All nodes are connected to a central hub.
+- Ring Topology: Each node is connected to exactly two other nodes, forming a single continuous pathway.
+- Bus Topology: All devices share a single communication line.
+- Mesh Topology: Every node is connected to every other node.
+
+4. Network Protocols
+- TCP/IP (Transmission Control Protocol/Internet Protocol): Standard protocol for sending data over networks.
+- HTTP (Hypertext Transfer Protocol): Used for transferring web pages.
+- FTP (File Transfer Protocol): Used for transferring files between computers.
+- SMTP (Simple Mail Transfer Protocol): Used for sending emails.
+
+5. OSI Model
+The OSI (Open Systems Interconnection) model divides network communication into seven layers:
+1. Physical Layer
+2. Data Link Layer
+3. Network Layer
+4. Transport Layer
+5. Session Layer
+6. Presentation Layer
+7. Application Layer
+
+6. IP Addressing
+An IP address is a unique identifier for a device on a network. IPv4 addresses are 32-bit numbers usually represented in decimal format, e.g., 192.168.1.1. IPv6 addresses are 128-bit numbers written in hexadecimal.
+
+7. Subnetting
+Subnetting is the practice of dividing a network into smaller sub-networks. It improves network performance and security.
+
+8. Network Security
+- Firewalls: Control incoming and outgoing network traffic.
+- Encryption: Converts data into a coded form to prevent unauthorized access.
+- VPN (Virtual Private Network): Provides a secure connection over the Internet.
+
+9. Wireless Networks
+Wireless networks use radio waves instead of cables. Wi-Fi and Bluetooth are common wireless technologies.
